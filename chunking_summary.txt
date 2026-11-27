@@ -1,0 +1,448 @@
+DAY 13 - CHUNKING STRATEGY COMPARISON
+
+Document: hr_leave_policy.txt
+Fixed chunks: 4
+Recursive chunks: 3
+
+Query: How many casual leave and sick leave days are provided annually?
+
+Strategy: Fixed 500 characters
+Rank: 1
+Distance: 0.2059
+Text: -over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Co
+
+Rank: 2
+Distance: 0.2400
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sic
+
+Rank: 3
+Distance: 0.3007
+Text: mpany holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+
+Strategy: Recursive 800/100
+Rank: 1
+Distance: 0.2653
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sick leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance.
+
+Rank: 2
+Distance: 0.2706
+Text: Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry-over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10.
+
+Rank: 3
+Distance: 0.2831
+Text: notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Company holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+------------------------------------------------------------
+
+Query: How many days in advance must casual leave be applied for?
+
+Strategy: Fixed 500 characters
+Rank: 1
+Distance: 0.2540
+Text: -over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Co
+
+Rank: 2
+Distance: 0.2653
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sic
+
+Rank: 3
+Distance: 0.3385
+Text: k leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry
+
+Strategy: Recursive 800/100
+Rank: 1
+Distance: 0.2716
+Text: Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry-over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10.
+
+Rank: 2
+Distance: 0.2724
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sick leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance.
+
+Rank: 3
+Distance: 0.2872
+Text: notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Company holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+------------------------------------------------------------
+
+Query: When can an employee apply for sick leave?
+
+Strategy: Fixed 500 characters
+Rank: 1
+Distance: 0.3155
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sic
+
+Rank: 2
+Distance: 0.3327
+Text: -over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Co
+
+Rank: 3
+Distance: 0.3728
+Text: k leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry
+
+Strategy: Recursive 800/100
+Rank: 1
+Distance: 0.3175
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sick leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance.
+
+Rank: 2
+Distance: 0.3503
+Text: Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry-over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10.
+
+Rank: 3
+Distance: 0.4062
+Text: notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Company holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+------------------------------------------------------------
+
+Query: Are half-day casual leave and sick leave allowed?
+
+Strategy: Fixed 500 characters
+Rank: 1
+Distance: 0.2195
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sic
+
+Rank: 2
+Distance: 0.2437
+Text: -over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Co
+
+Rank: 3
+Distance: 0.3290
+Text: mpany holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+
+Strategy: Recursive 800/100
+Rank: 1
+Distance: 0.2375
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sick leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance.
+
+Rank: 2
+Distance: 0.2734
+Text: Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry-over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10.
+
+Rank: 3
+Distance: 0.2984
+Text: notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Company holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+------------------------------------------------------------
+
+Query: When are annual leave balances credited?
+
+Strategy: Fixed 500 characters
+Rank: 1
+Distance: 0.3417
+Text: -over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Co
+
+Rank: 2
+Distance: 0.3625
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sic
+
+Rank: 3
+Distance: 0.3670
+Text: k leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry
+
+Strategy: Recursive 800/100
+Rank: 1
+Distance: 0.3435
+Text: Balance limit and loss of pay
+An employee cannot apply for more days than their available balance. Extra days are loss of pay (LOP), and only with HR approval.
+
+6. Cancelling leave
+Approved leave can be cancelled by the employee before the leave start date. The manager is notified by email.
+
+7. Carry-over of unused leave
+Up to 5 days of unused casual leave can be carried over to the next year. Carried-over days must be used by 31 March, or they lapse. Sick leave cannot be carried over.
+
+8. Leave during probation
+During the first 3 months (probation), employees can take sick leave only. Casual leave can be used from the fourth month.
+
+9. Leave during the notice period
+Casual leave during the notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10.
+
+Rank: 2
+Distance: 0.3765
+Text: SAMPLE LEAVE POLICY (made up, for training only)
+
+1. Leave types and balance
+Every employee gets 12 days of casual leave (CL) and 8 days of sick leave (SL) per calendar year. Leave is credited on 1 January.
+
+2. Applying for leave
+Apply for leave in the HR portal. Casual leave must be applied for at least 2 working days in advance. Sick leave can be applied on the same day, or within 2 working days after returning to work.
+
+3. Half-day leave
+Half-day leave is allowed for both casual leave and sick leave.
+
+4. Approval
+The reporting manager approves or rejects a leave request within 2 working days. If the manager is on leave, the request goes to the backup approver named in the HR portal.
+
+5. Balance limit and loss of pay
+An employee cannot apply for more days than their available balance.
+
+Rank: 3
+Distance: 0.3799
+Text: notice period needs HR approval. Unused casual leave is not paid out when an employee leaves.
+
+10. Company holidays
+There are 10 company holidays each year. The list is published in the HR portal every December. A company holiday that falls inside a leave period is not counted as leave.
+
+------------------------------------------------------------
+
